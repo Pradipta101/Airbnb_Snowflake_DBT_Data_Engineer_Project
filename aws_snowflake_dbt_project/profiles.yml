@@ -1,0 +1,13 @@
+aws_snowflake_dbt_project:
+  outputs:
+    dev:
+      account: TTMIMUQ-OT70164
+      database: AIRBNB
+      password: Snowflake@2026
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: Pradiptasingh10
+      warehouse: COMPUTE_WH
+  target: dev
